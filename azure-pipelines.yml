@@ -1,0 +1,2 @@
+# This pipeline is removed in favor of GitHub Actions.
+# Please refer to .github/workflows/docker-publish.yml
